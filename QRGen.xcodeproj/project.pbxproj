@@ -117,6 +117,7 @@
 				Resources/popup.css,
 				Resources/popup.html,
 				Resources/popup.js,
+				Resources/qrcode.min.js,
 				SafariWebExtensionHandler.swift,
 			);
 			target = 2A348D142E5630C8007C8357 /* QRGen Extension (iOS) */;
@@ -132,9 +133,24 @@
 				Resources/popup.css,
 				Resources/popup.html,
 				Resources/popup.js,
+				Resources/qrcode.min.js,
 				SafariWebExtensionHandler.swift,
 			);
 			target = 2A348D1E2E5630C8007C8357 /* QRGen Extension (macOS) */;
+		};
+		2A348D612E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen (iOS)" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/qrcode.min.js,
+			);
+			target = 2A348CF62E5630C8007C8357 /* QRGen (iOS) */;
+		};
+		2A348D622E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen (macOS)" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/qrcode.min.js,
+			);
+			target = 2A348D082E5630C8007C8357 /* QRGen (macOS) */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -151,6 +167,8 @@
 		2A348CE82E5630C8007C8357 /* Shared (Extension) */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
+				2A348D612E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen (iOS)" target */,
+				2A348D622E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen (macOS)" target */,
 				2A348D572E5630C8007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen Extension (iOS)" target */,
 				2A348D582E5630C8007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen Extension (macOS)" target */,
 			);
