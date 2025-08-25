@@ -7,8 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		2A348D162E5630C8007C8357 /* QRGen Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2A348D152E5630C8007C8357 /* QRGen Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		2A348D202E5630C8007C8357 /* QRGen Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2A348D1F2E5630C8007C8357 /* QRGen Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		2A348D162E5630C8007C8357 /* QRCoder Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2A348D152E5630C8007C8357 /* QRCoder Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		2A348D202E5630C8007C8357 /* QRCoder Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2A348D1F2E5630C8007C8357 /* QRCoder Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -17,14 +17,14 @@
 			containerPortal = 2A348CDB2E5630C7007C8357 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 2A348D142E5630C8007C8357;
-			remoteInfo = "QRGen Extension (iOS)";
+			remoteInfo = "QRCoder Extension (iOS)";
 		};
 		2A348D212E5630C8007C8357 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 2A348CDB2E5630C7007C8357 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 2A348D1E2E5630C8007C8357;
-			remoteInfo = "QRGen Extension (macOS)";
+			remoteInfo = "QRCoder Extension (macOS)";
 		};
 /* End PBXContainerItemProxy section */
 
@@ -35,7 +35,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				2A348D162E5630C8007C8357 /* QRGen Extension.appex in Embed Foundation Extensions */,
+				2A348D162E5630C8007C8357 /* QRCoder Extension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -46,7 +46,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				2A348D202E5630C8007C8357 /* QRGen Extension.appex in Embed Foundation Extensions */,
+				2A348D202E5630C8007C8357 /* QRCoder Extension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -54,14 +54,14 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		2A348CF72E5630C8007C8357 /* QRGen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QRGen.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		2A348D092E5630C8007C8357 /* QRGen.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QRGen.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		2A348D152E5630C8007C8357 /* QRGen Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "QRGen Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
-		2A348D1F2E5630C8007C8357 /* QRGen Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "QRGen Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A348CF72E5630C8007C8357 /* QRCoder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QRCoder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A348D092E5630C8007C8357 /* QRCoder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QRCoder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A348D152E5630C8007C8357 /* QRCoder Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "QRCoder Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2A348D1F2E5630C8007C8357 /* QRCoder Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "QRCoder Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		2A348D442E5630C8007C8357 /* Exceptions for "Shared (App)" folder in "QRGen (iOS)" target */ = {
+		2A348D442E5630C8007C8357 /* Exceptions for "Shared (App)" folder in "QRCoder (iOS)" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				"/Localized: Resources/Main.html",
@@ -71,23 +71,23 @@
 				Resources/Style.css,
 				ViewController.swift,
 			);
-			target = 2A348CF62E5630C8007C8357 /* QRGen (iOS) */;
+			target = 2A348CF62E5630C8007C8357 /* QRCoder (iOS) */;
 		};
-		2A348D482E5630C8007C8357 /* Exceptions for "iOS (Extension)" folder in "QRGen Extension (iOS)" target */ = {
+		2A348D482E5630C8007C8357 /* Exceptions for "iOS (Extension)" folder in "QRCoder Extension (iOS)" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 2A348D142E5630C8007C8357 /* QRGen Extension (iOS) */;
+			target = 2A348D142E5630C8007C8357 /* QRCoder Extension (iOS) */;
 		};
-		2A348D4D2E5630C8007C8357 /* Exceptions for "iOS (App)" folder in "QRGen (iOS)" target */ = {
+		2A348D4D2E5630C8007C8357 /* Exceptions for "iOS (App)" folder in "QRCoder (iOS)" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 2A348CF62E5630C8007C8357 /* QRGen (iOS) */;
+			target = 2A348CF62E5630C8007C8357 /* QRCoder (iOS) */;
 		};
-		2A348D4E2E5630C8007C8357 /* Exceptions for "Shared (App)" folder in "QRGen (macOS)" target */ = {
+		2A348D4E2E5630C8007C8357 /* Exceptions for "Shared (App)" folder in "QRCoder (macOS)" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				"/Localized: Resources/Main.html",
@@ -97,16 +97,16 @@
 				Resources/Style.css,
 				ViewController.swift,
 			);
-			target = 2A348D082E5630C8007C8357 /* QRGen (macOS) */;
+			target = 2A348D082E5630C8007C8357 /* QRCoder (macOS) */;
 		};
-		2A348D522E5630C8007C8357 /* Exceptions for "macOS (Extension)" folder in "QRGen Extension (macOS)" target */ = {
+		2A348D522E5630C8007C8357 /* Exceptions for "macOS (Extension)" folder in "QRCoder Extension (macOS)" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 2A348D1E2E5630C8007C8357 /* QRGen Extension (macOS) */;
+			target = 2A348D1E2E5630C8007C8357 /* QRCoder Extension (macOS) */;
 		};
-		2A348D572E5630C8007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen Extension (iOS)" target */ = {
+		2A348D572E5630C8007C8357 /* Exceptions for "Shared (Extension)" folder in "QRCoder Extension (iOS)" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Resources/_locales,
@@ -120,9 +120,9 @@
 				Resources/qrcode.min.js,
 				SafariWebExtensionHandler.swift,
 			);
-			target = 2A348D142E5630C8007C8357 /* QRGen Extension (iOS) */;
+			target = 2A348D142E5630C8007C8357 /* QRCoder Extension (iOS) */;
 		};
-		2A348D582E5630C8007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen Extension (macOS)" target */ = {
+		2A348D582E5630C8007C8357 /* Exceptions for "Shared (Extension)" folder in "QRCoder Extension (macOS)" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Resources/_locales,
@@ -136,21 +136,21 @@
 				Resources/qrcode.min.js,
 				SafariWebExtensionHandler.swift,
 			);
-			target = 2A348D1E2E5630C8007C8357 /* QRGen Extension (macOS) */;
+			target = 2A348D1E2E5630C8007C8357 /* QRCoder Extension (macOS) */;
 		};
-		2A348D612E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen (iOS)" target */ = {
+		2A348D612E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRCoder (iOS)" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Resources/qrcode.min.js,
 			);
-			target = 2A348CF62E5630C8007C8357 /* QRGen (iOS) */;
+			target = 2A348CF62E5630C8007C8357 /* QRCoder (iOS) */;
 		};
-		2A348D622E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen (macOS)" target */ = {
+		2A348D622E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRCoder (macOS)" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Resources/qrcode.min.js,
 			);
-			target = 2A348D082E5630C8007C8357 /* QRGen (macOS) */;
+			target = 2A348D082E5630C8007C8357 /* QRCoder (macOS) */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -158,8 +158,8 @@
 		2A348CDF2E5630C7007C8357 /* Shared (App) */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				2A348D442E5630C8007C8357 /* Exceptions for "Shared (App)" folder in "QRGen (iOS)" target */,
-				2A348D4E2E5630C8007C8357 /* Exceptions for "Shared (App)" folder in "QRGen (macOS)" target */,
+				2A348D442E5630C8007C8357 /* Exceptions for "Shared (App)" folder in "QRCoder (iOS)" target */,
+				2A348D4E2E5630C8007C8357 /* Exceptions for "Shared (App)" folder in "QRCoder (macOS)" target */,
 			);
 			path = "Shared (App)";
 			sourceTree = "<group>";
@@ -167,10 +167,10 @@
 		2A348CE82E5630C8007C8357 /* Shared (Extension) */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				2A348D612E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen (iOS)" target */,
-				2A348D622E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen (macOS)" target */,
-				2A348D572E5630C8007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen Extension (iOS)" target */,
-				2A348D582E5630C8007C8357 /* Exceptions for "Shared (Extension)" folder in "QRGen Extension (macOS)" target */,
+				2A348D612E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRCoder (iOS)" target */,
+				2A348D622E5637B4007C8357 /* Exceptions for "Shared (Extension)" folder in "QRCoder (macOS)" target */,
+				2A348D572E5630C8007C8357 /* Exceptions for "Shared (Extension)" folder in "QRCoder Extension (iOS)" target */,
+				2A348D582E5630C8007C8357 /* Exceptions for "Shared (Extension)" folder in "QRCoder Extension (macOS)" target */,
 			);
 			explicitFolders = (
 				Resources/_locales,
@@ -182,7 +182,7 @@
 		2A348CF92E5630C8007C8357 /* iOS (App) */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				2A348D4D2E5630C8007C8357 /* Exceptions for "iOS (App)" folder in "QRGen (iOS)" target */,
+				2A348D4D2E5630C8007C8357 /* Exceptions for "iOS (App)" folder in "QRCoder (iOS)" target */,
 			);
 			path = "iOS (App)";
 			sourceTree = "<group>";
@@ -195,7 +195,7 @@
 		2A348D192E5630C8007C8357 /* iOS (Extension) */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				2A348D482E5630C8007C8357 /* Exceptions for "iOS (Extension)" folder in "QRGen Extension (iOS)" target */,
+				2A348D482E5630C8007C8357 /* Exceptions for "iOS (Extension)" folder in "QRCoder Extension (iOS)" target */,
 			);
 			path = "iOS (Extension)";
 			sourceTree = "<group>";
@@ -203,7 +203,7 @@
 		2A348D232E5630C8007C8357 /* macOS (Extension) */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				2A348D522E5630C8007C8357 /* Exceptions for "macOS (Extension)" folder in "QRGen Extension (macOS)" target */,
+				2A348D522E5630C8007C8357 /* Exceptions for "macOS (Extension)" folder in "QRCoder Extension (macOS)" target */,
 			);
 			path = "macOS (Extension)";
 			sourceTree = "<group>";
@@ -258,10 +258,10 @@
 		2A348CF82E5630C8007C8357 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				2A348CF72E5630C8007C8357 /* QRGen.app */,
-				2A348D092E5630C8007C8357 /* QRGen.app */,
-				2A348D152E5630C8007C8357 /* QRGen Extension.appex */,
-				2A348D1F2E5630C8007C8357 /* QRGen Extension.appex */,
+				2A348CF72E5630C8007C8357 /* QRCoder.app */,
+				2A348D092E5630C8007C8357 /* QRCoder.app */,
+				2A348D152E5630C8007C8357 /* QRCoder Extension.appex */,
+				2A348D1F2E5630C8007C8357 /* QRCoder Extension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -269,9 +269,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		2A348CF62E5630C8007C8357 /* QRGen (iOS) */ = {
+		2A348CF62E5630C8007C8357 /* QRCoder (iOS) */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2A348D4A2E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRGen (iOS)" */;
+			buildConfigurationList = 2A348D4A2E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRCoder (iOS)" */;
 			buildPhases = (
 				2A348CF32E5630C8007C8357 /* Sources */,
 				2A348CF42E5630C8007C8357 /* Frameworks */,
@@ -286,16 +286,16 @@
 			fileSystemSynchronizedGroups = (
 				2A348CF92E5630C8007C8357 /* iOS (App) */,
 			);
-			name = "QRGen (iOS)";
+			name = "QRCoder (iOS)";
 			packageProductDependencies = (
 			);
-			productName = "QRGen (iOS)";
-			productReference = 2A348CF72E5630C8007C8357 /* QRGen.app */;
+			productName = "QRCoder (iOS)";
+			productReference = 2A348CF72E5630C8007C8357 /* QRCoder.app */;
 			productType = "com.apple.product-type.application";
 		};
-		2A348D082E5630C8007C8357 /* QRGen (macOS) */ = {
+		2A348D082E5630C8007C8357 /* QRCoder (macOS) */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2A348D542E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRGen (macOS)" */;
+			buildConfigurationList = 2A348D542E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRCoder (macOS)" */;
 			buildPhases = (
 				2A348D052E5630C8007C8357 /* Sources */,
 				2A348D062E5630C8007C8357 /* Frameworks */,
@@ -310,16 +310,16 @@
 			fileSystemSynchronizedGroups = (
 				2A348D0A2E5630C8007C8357 /* macOS (App) */,
 			);
-			name = "QRGen (macOS)";
+			name = "QRCoder (macOS)";
 			packageProductDependencies = (
 			);
-			productName = "QRGen (macOS)";
-			productReference = 2A348D092E5630C8007C8357 /* QRGen.app */;
+			productName = "QRCoder (macOS)";
+			productReference = 2A348D092E5630C8007C8357 /* QRCoder.app */;
 			productType = "com.apple.product-type.application";
 		};
-		2A348D142E5630C8007C8357 /* QRGen Extension (iOS) */ = {
+		2A348D142E5630C8007C8357 /* QRCoder Extension (iOS) */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2A348D452E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRGen Extension (iOS)" */;
+			buildConfigurationList = 2A348D452E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRCoder Extension (iOS)" */;
 			buildPhases = (
 				2A348D112E5630C8007C8357 /* Sources */,
 				2A348D122E5630C8007C8357 /* Frameworks */,
@@ -332,16 +332,16 @@
 			fileSystemSynchronizedGroups = (
 				2A348D192E5630C8007C8357 /* iOS (Extension) */,
 			);
-			name = "QRGen Extension (iOS)";
+			name = "QRCoder Extension (iOS)";
 			packageProductDependencies = (
 			);
-			productName = "QRGen Extension (iOS)";
-			productReference = 2A348D152E5630C8007C8357 /* QRGen Extension.appex */;
+			productName = "QRCoder Extension (iOS)";
+			productReference = 2A348D152E5630C8007C8357 /* QRCoder Extension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
-		2A348D1E2E5630C8007C8357 /* QRGen Extension (macOS) */ = {
+		2A348D1E2E5630C8007C8357 /* QRCoder Extension (macOS) */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2A348D4F2E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRGen Extension (macOS)" */;
+			buildConfigurationList = 2A348D4F2E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRCoder Extension (macOS)" */;
 			buildPhases = (
 				2A348D1B2E5630C8007C8357 /* Sources */,
 				2A348D1C2E5630C8007C8357 /* Frameworks */,
@@ -354,11 +354,11 @@
 			fileSystemSynchronizedGroups = (
 				2A348D232E5630C8007C8357 /* macOS (Extension) */,
 			);
-			name = "QRGen Extension (macOS)";
+			name = "QRCoder Extension (macOS)";
 			packageProductDependencies = (
 			);
-			productName = "QRGen Extension (macOS)";
-			productReference = 2A348D1F2E5630C8007C8357 /* QRGen Extension.appex */;
+			productName = "QRCoder Extension (macOS)";
+			productReference = 2A348D1F2E5630C8007C8357 /* QRCoder Extension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
@@ -385,7 +385,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 2A348CDE2E5630C7007C8357 /* Build configuration list for PBXProject "QRGen" */;
+			buildConfigurationList = 2A348CDE2E5630C7007C8357 /* Build configuration list for PBXProject "QRCoder" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -399,10 +399,10 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				2A348CF62E5630C8007C8357 /* QRGen (iOS) */,
-				2A348D082E5630C8007C8357 /* QRGen (macOS) */,
-				2A348D142E5630C8007C8357 /* QRGen Extension (iOS) */,
-				2A348D1E2E5630C8007C8357 /* QRGen Extension (macOS) */,
+				2A348CF62E5630C8007C8357 /* QRCoder (iOS) */,
+				2A348D082E5630C8007C8357 /* QRCoder (macOS) */,
+				2A348D142E5630C8007C8357 /* QRCoder Extension (iOS) */,
+				2A348D1E2E5630C8007C8357 /* QRCoder Extension (macOS) */,
 			);
 		};
 /* End PBXProject section */
@@ -472,12 +472,12 @@
 /* Begin PBXTargetDependency section */
 		2A348D182E5630C8007C8357 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 2A348D142E5630C8007C8357 /* QRGen Extension (iOS) */;
+			target = 2A348D142E5630C8007C8357 /* QRCoder Extension (iOS) */;
 			targetProxy = 2A348D172E5630C8007C8357 /* PBXContainerItemProxy */;
 		};
 		2A348D222E5630C8007C8357 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 2A348D1E2E5630C8007C8357 /* QRGen Extension (macOS) */;
+			target = 2A348D1E2E5630C8007C8357 /* QRCoder Extension (macOS) */;
 			targetProxy = 2A348D212E5630C8007C8357 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -491,7 +491,7 @@
 				DEVELOPMENT_TEAM = BAFS86PG22;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "QRGen Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "QRCoder Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -504,8 +504,8 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRGen.Extension;
-				PRODUCT_NAME = "QRGen Extension";
+				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRCoder.Extension;
+				PRODUCT_NAME = "QRCoder Extension";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -522,7 +522,7 @@
 				DEVELOPMENT_TEAM = BAFS86PG22;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "QRGen Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "QRCoder Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -535,8 +535,8 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRGen.Extension;
-				PRODUCT_NAME = "QRGen Extension";
+				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRCoder.Extension;
+				PRODUCT_NAME = "QRCoder Extension";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -556,7 +556,8 @@
 				DEVELOPMENT_TEAM = BAFS86PG22;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "iOS (App)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = QRGen;
+				INFOPLIST_KEY_CFBundleDisplayName = QRCoder;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -574,9 +575,14 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRGen;
-				PRODUCT_NAME = QRGen;
+				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRCoder;
+				PRODUCT_NAME = QRCoder;
+				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -593,7 +599,8 @@
 				DEVELOPMENT_TEAM = BAFS86PG22;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "iOS (App)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = QRGen;
+				INFOPLIST_KEY_CFBundleDisplayName = QRCoder;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
@@ -611,9 +618,14 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRGen;
-				PRODUCT_NAME = QRGen;
+				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRCoder;
+				PRODUCT_NAME = QRCoder;
+				REGISTER_APP_GROUPS = YES;
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -624,14 +636,14 @@
 		2A348D502E5630C8007C8357 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = "macOS (Extension)/QRGen.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "macOS (Extension)/QRCoder.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = BAFS86PG22;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "QRGen Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "QRCoder Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -644,8 +656,8 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRGen.Extension;
-				PRODUCT_NAME = "QRGen Extension";
+				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRCoder.Extension;
+				PRODUCT_NAME = "QRCoder Extension";
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -656,14 +668,14 @@
 		2A348D512E5630C8007C8357 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = "macOS (Extension)/QRGen.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "macOS (Extension)/QRCoder.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = BAFS86PG22;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = "QRGen Extension";
+				INFOPLIST_KEY_CFBundleDisplayName = "QRCoder Extension";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -676,8 +688,8 @@
 					"-framework",
 					SafariServices,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRGen.Extension;
-				PRODUCT_NAME = "QRGen Extension";
+				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRCoder.Extension;
+				PRODUCT_NAME = "QRCoder Extension";
 				SDKROOT = macosx;
 				SKIP_INSTALL = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -690,13 +702,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "macOS (App)/QRGen.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/QRCoder.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = BAFS86PG22;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = QRGen;
+				INFOPLIST_KEY_CFBundleDisplayName = QRCoder;
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -711,8 +723,8 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRGen;
-				PRODUCT_NAME = QRGen;
+				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRCoder;
+				PRODUCT_NAME = QRCoder;
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = macosx;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -725,13 +737,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = "macOS (App)/QRGen.entitlements";
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/QRCoder.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = BAFS86PG22;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = QRGen;
+				INFOPLIST_KEY_CFBundleDisplayName = QRCoder;
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -746,8 +758,8 @@
 					"-framework",
 					WebKit,
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRGen;
-				PRODUCT_NAME = QRGen;
+				PRODUCT_BUNDLE_IDENTIFIER = com.weifang.QRCoder;
+				PRODUCT_NAME = QRCoder;
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = macosx;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -874,7 +886,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2A348CDE2E5630C7007C8357 /* Build configuration list for PBXProject "QRGen" */ = {
+		2A348CDE2E5630C7007C8357 /* Build configuration list for PBXProject "QRCoder" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				2A348D592E5630C8007C8357 /* Debug */,
@@ -883,7 +895,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		2A348D452E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRGen Extension (iOS)" */ = {
+		2A348D452E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRCoder Extension (iOS)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				2A348D462E5630C8007C8357 /* Debug */,
@@ -892,7 +904,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		2A348D4A2E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRGen (iOS)" */ = {
+		2A348D4A2E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRCoder (iOS)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				2A348D4B2E5630C8007C8357 /* Debug */,
@@ -901,7 +913,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		2A348D4F2E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRGen Extension (macOS)" */ = {
+		2A348D4F2E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRCoder Extension (macOS)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				2A348D502E5630C8007C8357 /* Debug */,
@@ -910,7 +922,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		2A348D542E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRGen (macOS)" */ = {
+		2A348D542E5630C8007C8357 /* Build configuration list for PBXNativeTarget "QRCoder (macOS)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				2A348D552E5630C8007C8357 /* Debug */,

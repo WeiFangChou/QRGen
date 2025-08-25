@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-QRGen is a Safari Web Extension for iOS and macOS that generates QR codes for the current tab's URL. The project uses Xcode with a multi-target structure supporting both platforms.
+QRCoder is a Safari Web Extension for iOS and macOS that generates QR codes for the current tab's URL. The project uses Xcode with a multi-target structure supporting both platforms.
 
 ## Architecture
 
@@ -29,11 +29,11 @@ QRGen is a Safari Web Extension for iOS and macOS that generates QR codes for th
 ### Building
 ```bash
 # Open project in Xcode
-open QRGen.xcodeproj
+open QRCoder.xcodeproj
 
 # Build from command line (requires xcodebuild)
-xcodebuild -project QRGen.xcodeproj -scheme "QRGen (iOS)" -configuration Debug
-xcodebuild -project QRGen.xcodeproj -scheme "QRGen (macOS)" -configuration Debug
+xcodebuild -project QRCoder.xcodeproj -scheme "QRCoder (iOS)" -configuration Debug
+xcodebuild -project QRCoder.xcodeproj -scheme "QRCoder (macOS)" -configuration Debug
 ```
 
 ### Testing Safari Extension
@@ -45,7 +45,7 @@ xcodebuild -project QRGen.xcodeproj -scheme "QRGen (macOS)" -configuration Debug
 - Swift code follows standard Apple conventions
 - Extension uses Manifest V3 format
 - Cross-platform compatibility handled via preprocessor directives (`#if os(iOS)` / `#elseif os(macOS)`)
-- Bundle identifier: `com.weifang.QRGen.Extension`
+- Bundle identifier: `com.weifang.QRCoder.Extension`
 
 ## Extension Functionality
 
