@@ -1,0 +1,10 @@
+{
+    "extension_name": {
+        "message": "QR 產生器",
+        "description": "The display name for the extension."
+    },
+    "extension_description": {
+        "message": "為目前頁面的網址產生 QR 碼",
+        "description": "Description of what the extension does."
+    }
+}

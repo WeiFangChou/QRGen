@@ -1,28 +1,28 @@
-const bodyWidth = document.body.clientWidth;
+function createQRCode(container, text) {
+  const isDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  new QRCode(container, {
+    text: text,
+    width: 200,
+    height: 200,
+    colorDark: isDarkMode ? "#ffffff" : "#000000",
+    colorLight: isDarkMode ? "#000000" : "#ffffff"
+  });
+}
+
+async function getCurrentTabUrl() {
+  const api = typeof browser !== 'undefined' ? browser : chrome;
+  const [tab] = await api.tabs.query({ active: true, currentWindow: true });
+  return tab.url || "no-url";
+}
 
 document.addEventListener("DOMContentLoaded", async () => {
   try {
-    const qrcodeDiv = document.getElementById("qrcode")
-    // 取得目前 tab
-    const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
-    const url = tab.url || "no-url";
-    const width = await getBodyWidth();
-    // 插入 QR Code
-    new QRCode(qrcodeDiv, { text: url });
+    const qrcodeDiv = document.getElementById("qrcode");
+    const url = await getCurrentTabUrl();
+    createQRCode(qrcodeDiv, url);
   } catch (err) {
     console.error("QR Code 生成失敗:", err);
+    const qrcodeDiv = document.getElementById("qrcode");
+    qrcodeDiv.innerHTML = '<p style="text-align: center; color: #888;">無法產生 QR Code</p>';
   }
 });
-
-
-function getBodyWidth() {
-    if (document.readyState === 'loading') {
-        return new Promise((resolve) => {
-            document.addEventListener('DOMContentLoaded', () => {
-                resolve(document.body.getBoundingClientRect().width);
-            });
-        });
-    } else {
-        return document.body.getBoundingClientRect().width;
-    }
-}
